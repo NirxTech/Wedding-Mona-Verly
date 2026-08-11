@@ -1,0 +1,1223 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#8f4653">
+  <meta name="description" content="Undangan Pernikahan Mona & Verly — 28 Agustus 2026">
+  <title>Mona & Verly — The Wedding</title>
+
+  <!-- Tailwind CSS v4 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Premium typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri:wght@400;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- =========================================================
+       OPENING GATE
+  ========================================================== -->
+  <div id="openingGate" class="fixed inset-0 z-[9999] overflow-hidden bg-[#6f303d]">
+    <div class="absolute inset-0 bg-cover bg-center"
+      style="background-image:
+      linear-gradient(135deg, rgba(67,27,34,.78), rgba(111,48,61,.64)),
+      url('https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Gadang%20-%20Rumah%20Adat%20Minangkabau.jpg');">
+    </div>
+
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_15%,rgba(42,15,21,.68)_100%)]"></div>
+
+    <div class="relative flex min-h-screen items-center justify-center px-5 py-8">
+      <div class="gate-panel w-full max-w-md text-center text-[#fff8f1]">
+
+        <p class="font-body text-[10px] uppercase tracking-[.42em] opacity-80">
+          The Wedding Of
+        </p>
+
+        <h1 class="mt-5 font-script text-6xl leading-none sm:text-7xl">
+          Mona
+          <span class="mx-1 font-serif text-3xl">&</span>
+          Verly
+        </h1>
+
+        <div class="mx-auto my-7 h-px w-28 bg-[#e8c68d]/70"></div>
+
+        <p class="font-serif text-sm italic opacity-90">
+          Jum'at, 28 Agustus 2026
+        </p>
+
+        <div class="mt-12 text-left">
+          <label for="guestName"
+            class="relative block border-b border-[#f8e8d8]/40 pb-2 transition focus-within:border-[#e8c68d]">
+            <span class="pointer-events-none absolute left-0 top-0 text-xs text-[#f8e8d8]/60 transition-all"
+              id="guestLabel">
+              Nama Tamu
+            </span>
+            <input
+              id="guestName"
+              type="text"
+              autocomplete="name"
+              class="w-full bg-transparent pt-5 text-base text-white outline-none placeholder:text-transparent"
+              placeholder="Nama Tamu">
+          </label>
+        </div>
+
+        <button id="openInvitation"
+          class="luxury-button mt-9 w-full border border-[#e8c68d]/70 bg-[#9d5260]/55 px-7 py-4 text-[10px] font-semibold uppercase tracking-[.28em] text-[#fffaf4] backdrop-blur-md transition hover:bg-[#b66573]/70">
+          Buka Undangan
+        </button>
+
+        <p class="mt-5 font-body text-[9px] uppercase tracking-[.25em] text-[#fff8f1]/50">
+          Dimohon untuk mengisi dengan nama lengkap
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- =========================================================
+       FLOATING CONTROLS
+  ========================================================== -->
+  <button id="musicToggle"
+    aria-label="Putar musik"
+    class="fixed right-5 top-5 z-50 hidden h-11 w-11 items-center justify-center border border-white/30 bg-[#702f3d]/60 text-white shadow-xl backdrop-blur-xl transition hover:bg-[#8f4653]">
+    <span id="musicIcon">♫</span>
+  </button>
+
+  <button id="backTop"
+    aria-label="Kembali ke atas"
+    class="fixed bottom-5 right-5 z-40 hidden h-10 w-10 items-center justify-center border border-[#b9787f]/40 bg-[#fff8f1]/85 text-[#7e3947] shadow-lg backdrop-blur-xl">
+    ↑
+  </button>
+
+
+  <!-- =========================================================
+       HERO
+  ========================================================== -->
+  <main id="mainContent" class="hidden">
+
+    <section id="home"
+      class="hero relative flex min-h-screen items-end overflow-hidden text-white">
+
+      <div class="hero-background absolute inset-0"
+        style="background-image:
+        linear-gradient(to bottom, rgba(35,15,20,.25), rgba(50,18,26,.68)),
+        radial-gradient(circle at center, transparent 20%, rgba(35,15,20,.55) 100%),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Gadang%20-%20Rumah%20Adat%20Minangkabau.jpg');">
+      </div>
+
+      <div class="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#281017]/45 to-transparent"></div>
+
+      <!-- Floral corners -->
+
+      <div class="relative z-20 mx-auto w-full max-w-6xl px-6 pb-16 pt-32 text-center sm:pb-20">
+
+        <p class="fade-item font-arabic text-2xl text-[#f6e0c2]">
+          بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+        </p>
+
+        <p class="fade-item mt-4 font-body text-[9px] uppercase tracking-[.38em] text-[#f8e6d4]/85">
+          Assalamu'alaikum Warahmatullahi Wabarakatuh
+        </p>
+
+        <p class="fade-item mt-3 font-serif text-xs italic tracking-wide text-[#f5dcb9]/90">
+          Dua takdir yang ditakik di lauhulmahfuz, bermuara dalam ikatan suci yang diridhoi-Nya.
+        </p>
+
+        <p class="fade-item mt-8 font-serif text-sm italic text-[#f5dcb9]">
+          The Wedding Of
+        </p>
+
+        <h1 class="fade-item mt-2 font-script text-7xl leading-[.8] text-[#f9e5c3] drop-shadow-[0_4px_25px_rgba(0,0,0,.45)] sm:text-8xl md:text-9xl">
+          Mona <span class="mx-1 font-serif text-4xl sm:text-5xl">&</span> Verly
+        </h1>
+
+        <div class="fade-item mx-auto mt-8 flex items-center justify-center gap-4">
+          <span class="h-px w-14 bg-[#e7c58f]/70 sm:w-24"></span>
+          <span class="text-[#e7c58f]">✦</span>
+          <span class="h-px w-14 bg-[#e7c58f]/70 sm:w-24"></span>
+        </div>
+
+        <div class="fade-item mx-auto mt-7 inline-flex border border-[#e6c18a]/70 bg-[#753743]/55 px-7 py-2.5 backdrop-blur-md">
+          <span class="font-body text-[10px] font-semibold uppercase tracking-[.28em] text-[#fae6c6]">
+            Jum'at, 28 Agustus 2026
+          </span>
+        </div>
+
+        <p class="fade-item mt-9 font-serif text-sm text-[#f8e8d8]">
+          Kepada Yth.
+        </p>
+
+        <h2 id="heroGuestName"
+          class="fade-item mt-1 font-serif text-2xl font-semibold text-white sm:text-3xl">
+          Nama Tamu
+        </h2>
+
+        <div class="fade-item mt-10 flex justify-center">
+          <a href="#motto"
+            class="scroll-cue flex h-12 w-12 items-center justify-center border border-white/30 bg-white/10 text-xl backdrop-blur-md">
+            ↓
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         MOTTO / AR-RUM
+    ========================================================== -->
+    <section id="motto" class="relative overflow-hidden bg-[#f8e9df] py-20 sm:py-28">
+
+      <!-- Symmetrical 4-Corner Floral Frame (Rose Dark) -->
+      <div class="floral-corner-wrap floral-tl">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-tr">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-bl">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-br">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="relative mx-auto max-w-5xl px-6">
+
+        <div class="editorial-panel relative border border-[#a85a66]/25 bg-[#fffaf5]/80 px-6 py-14 text-center shadow-[0_25px_80px_rgba(111,48,61,.12)] sm:px-12 md:px-20">
+
+          <p class="fade-item section-kicker text-[#9a4c59]">
+            Motto Cinta
+          </p>
+
+          <div class="fade-item my-6 text-3xl text-[#9d5661]">م</div>
+
+          <p class="fade-item font-arabic text-xl leading-[2] text-[#5b3439] sm:text-2xl" dir="rtl">
+            وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا
+            لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+          </p>
+
+          <p class="fade-item mx-auto mt-6 max-w-2xl font-serif text-xs italic leading-7 text-[#874955]">
+            “Sebagaimana semesta menenun malam dan siang, demikianlah Allah mempertautkan dua jiwa yang semula asing. Dalam helatan takdir-Nya, rindu disatukan, keraguan diluluhkan, dan kasih dipatrikan menjadi kedamaian yang bersemayam di dalam dada.”
+          </p>
+
+          <p class="fade-item mx-auto mt-6 max-w-3xl font-serif text-sm leading-8 text-[#68444a]">
+            “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu
+            pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa
+            tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”
+          </p>
+
+          <p class="fade-item mt-6 font-serif text-sm font-semibold italic text-[#954957]">
+            QS. Ar-Rum : 21
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         SIMBOL & MAKNA
+    ========================================================== -->
+    <section id="symbol" class="relative overflow-hidden bg-[#994c5a] py-20 text-[#fff7ef] sm:py-28">
+
+      <div class="absolute inset-0 opacity-[.06]"
+        style="background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Floral%20Postcard%20transparent%20background.png');background-size:500px;background-position:center;">
+      </div>
+
+      <div class="relative mx-auto max-w-6xl px-6">
+
+        <div class="mb-12 text-center">
+          <p class="fade-item section-kicker text-[#f5d9b5]">
+            Simbol & Makna
+          </p>
+          <p class="fade-item mt-3 font-serif text-sm text-[#f7e2d0]/80">
+            Warisan Minangkabau yang kami bawa dalam perjalanan suci
+          </p>
+        </div>
+
+        <div class="grid gap-7 lg:grid-cols-2">
+
+          <!-- SUNTIANG -->
+          <article class="symbol-card fade-item">
+            <div class="symbol-image-wrap">
+              <img
+                src="./Suntiang.jpg"
+                alt="Suntiang Minangkabau"
+                loading="lazy">
+            </div>
+
+            <div class="symbol-content">
+              <p class="font-serif text-[10px] uppercase tracking-[.3em] text-[#f0c989]">
+                Anak Daro
+              </p>
+              <h3 class="mt-2 font-serif text-2xl text-[#fff4e6]">
+                Suntiang
+              </h3>
+              <p class="mt-4 text-sm leading-7 text-[#f7e3d7]/85">
+                Mahkota megah yang menjulang bukan sekadar perhiasan keanggunan.
+                Ia adalah tuah kehormatan dan pengingat mulianya tanggung jawab
+                seorang perempuan Minangkabau.
+              </p>
+            </div>
+          </article>
+
+          <!-- RINGS -->
+          <article class="symbol-card fade-item">
+            <div class="symbol-image-wrap">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Wedding%20ring.jpg"
+                alt="Cincin pernikahan"
+                loading="lazy">
+            </div>
+
+            <div class="symbol-content">
+              <p class="font-serif text-[10px] uppercase tracking-[.3em] text-[#f0c989]">
+                Ikatan
+              </p>
+              <h3 class="mt-2 font-serif text-2xl text-[#fff4e6]">
+                Cincin
+              </h3>
+              <p class="mt-4 text-sm leading-7 text-[#f7e3d7]/85">
+                Lingkaran tanpa jeda yang melingkar abadi di jemari.
+                Menjadi saksi batin atas janji suci yang tak terputus,
+                mengarungi samudera takdir bersama Ilahi.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         COUPLE
+    ========================================================== -->
+    <section id="couple" class="relative overflow-hidden bg-[#fbefe7] py-20 sm:py-28">
+
+      <div class="absolute inset-0 opacity-[.035]"
+        style="background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Floral%20Postcard%20transparent%20background.png');background-size:650px;">
+      </div>
+
+      <div class="relative mx-auto max-w-6xl px-6">
+
+        <div class="text-center">
+          <p class="fade-item font-arabic text-3xl text-[#87404d]">
+            بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+          </p>
+
+          <p class="fade-item mt-5 section-kicker text-[#a0515d]">
+            Mempelai
+          </p>
+        </div>
+
+        <div class="mt-14 grid items-center gap-12 lg:grid-cols-[1fr_auto_1fr]">
+
+          <div class="fade-item text-center lg:text-right">
+            <p class="font-body text-[10px] uppercase tracking-[.3em] text-[#a75b64]">
+              Anak Daro
+            </p>
+
+            <h2 class="mt-3 font-script text-6xl text-[#8f4050] sm:text-7xl">
+              Mona
+            </h2>
+
+            <p class="mt-4 font-serif text-sm font-semibold text-[#55373b]">
+              Mona Melda, Amd.Keb., S.ST
+            </p>
+
+            <p class="mt-4 text-sm leading-7 text-[#79555a]">
+              Putri dari pasangan<br>
+              <strong class="text-[#5b3c40]">Bapak Syafrol</strong><br>
+              &<br>
+              <strong class="text-[#5b3c40]">Ibu Jasni</strong>
+            </p>
+          </div>
+
+          <div class="fade-item relative mx-auto">
+            <div class="couple-frame">
+              <img
+                src="./silhouette_couple.png"
+                alt="Siluet Mempelai Minangkabau (Anak Daro & Marapulai)"
+                loading="lazy">
+            </div>
+          </div>
+
+          <div class="fade-item text-center lg:text-left">
+            <p class="font-body text-[10px] uppercase tracking-[.3em] text-[#a75b64]">
+              Marapulai
+            </p>
+
+            <h2 class="mt-3 font-script text-6xl text-[#8f4050] sm:text-7xl">
+              Verly
+            </h2>
+
+            <p class="mt-4 font-serif text-sm font-semibold text-[#55373b]">
+              Verly Pranky, S.Kom
+            </p>
+
+            <p class="mt-4 text-sm leading-7 text-[#79555a]">
+              Putra dari pasangan<br>
+              <strong class="text-[#5b3c40]">Bapak (Alm.) Dt. Yostelenjeni, S.Pd</strong><br>
+              &<br>
+              <strong class="text-[#5b3c40]">Ibu Roslina</strong>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         KISAH KAMI / PERJALANAN HIDUP KAMI
+    ========================================================== -->
+    <section id="story" class="relative overflow-hidden bg-[#f9ece4] py-20 sm:py-28">
+
+      <!-- Symmetrical 4-Corner Floral Frame (Rose Dark) -->
+      <div class="floral-corner-wrap floral-tl">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-tr">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-bl">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-br">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="relative z-10 mx-auto max-w-5xl px-6">
+
+        <div class="text-center">
+          <div class="fade-item inline-flex items-center gap-2 rounded-full border border-[#9d5260]/30 bg-[#fffaf5]/80 px-4 py-1.5 backdrop-blur-sm">
+            <span class="font-body text-[9px] font-semibold uppercase tracking-[.25em] text-[#9d5260]">
+              Jejak Yang Bertumbuh
+            </span>
+          </div>
+
+          <p class="fade-item mt-4 section-kicker text-[#a0515d]">
+            Kisah Kami
+          </p>
+
+          <h2 class="fade-item mt-2 font-script text-6xl text-[#8f4050] sm:text-7xl">
+            Perjalanan Hidup Kami
+          </h2>
+
+          <div class="fade-item mx-auto my-6 flex items-center justify-center gap-3">
+            <span class="h-px w-12 bg-gradient-to-r from-transparent via-[#9d5260]/40 to-transparent sm:w-20"></span>
+            <span class="text-xs text-[#9d5260]">✦</span>
+            <span class="h-px w-12 bg-gradient-to-r from-transparent via-[#9d5260]/40 to-transparent sm:w-20"></span>
+          </div>
+        </div>
+
+        <!-- Story Main Card Container -->
+        <div class="editorial-panel fade-item relative mt-10 rounded-3xl border border-[#a85a66]/25 bg-[#fffaf5]/85 p-6 shadow-[0_25px_80px_rgba(111,48,61,.12)] backdrop-blur-md sm:p-10 md:p-14">
+          
+          <div class="story-timeline relative pl-6 sm:pl-10">
+
+            <!-- Story Item 1 -->
+            <div class="story-item relative pb-10">
+              <div class="story-node"></div>
+              <div class="story-card fade-item">
+                <span class="font-body text-[9px] font-semibold uppercase tracking-[.28em] text-[#a75b64]">
+                  Fase 01
+                </span>
+                <h3 class="mt-1 font-serif text-2xl text-[#7e3947]">
+                  Awal Bertemu
+                </h3>
+                <p class="mt-3 font-serif text-sm leading-7 text-[#68444a]">
+                  Di antara miliaran jejak di bumi, Allah mempertemukan pandang yang teduh. Sebuah sapaan sederhana yang perlahan menjadi awal dari takdir yang indah.
+                </p>
+              </div>
+            </div>
+
+            <!-- Story Item 2 -->
+            <div class="story-item relative pb-10">
+              <div class="story-node"></div>
+              <div class="story-card fade-item">
+                <span class="font-body text-[9px] font-semibold uppercase tracking-[.28em] text-[#a75b64]">
+                  Fase 02
+                </span>
+                <h3 class="mt-1 font-serif text-2xl text-[#7e3947]">
+                  Keyakinan & Restu
+                </h3>
+                <p class="mt-3 font-serif text-sm leading-7 text-[#68444a]">
+                  Waktu menguji dan menguatkan. Keraguan luluh oleh doa yang seirama, meyakinkan dua hati untuk menetap dan melangkah bersama dalam ridho-Nya.
+                </p>
+              </div>
+            </div>
+
+            <!-- Story Item 3 -->
+            <div class="story-item relative">
+              <div class="story-node"></div>
+              <div class="story-card fade-item">
+                <span class="font-body text-[9px] font-semibold uppercase tracking-[.28em] text-[#a75b64]">
+                  Fase 03
+                </span>
+                <h3 class="mt-1 font-serif text-2xl text-[#7e3947]">
+                  Lamaran & Janji
+                </h3>
+                <p class="mt-3 font-serif text-sm leading-7 text-[#68444a]">
+                  Dua keluarga besar bermufakat dalam hangatnya adat Minangkabau. Mengikat janji suci dan menyatukan niat baik menuju hari yang penuh keberkahan.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Bottom Stat Badges (2 ACARA | 1 JANJI | ∞ DOA) -->
+          <div class="fade-item mt-12 grid grid-cols-3 gap-3 border-t border-[#a85a66]/20 pt-8 sm:gap-6">
+            <div class="story-stat-card">
+              <strong class="font-serif text-2xl text-[#8f4050] sm:text-3xl">2</strong>
+              <span class="font-body text-[9px] font-semibold uppercase tracking-[.2em] text-[#a75b64]">Acara</span>
+            </div>
+            <div class="story-stat-card">
+              <strong class="font-serif text-2xl text-[#8f4050] sm:text-3xl">1</strong>
+              <span class="font-body text-[9px] font-semibold uppercase tracking-[.2em] text-[#a75b64]">Janji</span>
+            </div>
+            <div class="story-stat-card">
+              <strong class="font-serif text-2xl text-[#8f4050] sm:text-3xl">∞</strong>
+              <span class="font-body text-[9px] font-semibold uppercase tracking-[.2em] text-[#a75b64]">Doa</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         COUNTDOWN
+    ========================================================== -->
+    <section id="countdown" class="relative overflow-hidden bg-[#7a3543] py-20 text-white sm:py-28">
+
+      <!-- Background texture & radial glow -->
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,.12),transparent_65%)]"></div>
+      <div class="absolute inset-0 opacity-[.06]"
+        style="background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Floral%20Postcard%20transparent%20background.png');background-size:500px;background-position:center;">
+      </div>
+
+      <!-- Symmetrical 4-Corner Floral Frame (Gold Light) -->
+      <div class="floral-corner-wrap floral-tl">
+        <svg class="floral-svg-light w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-tr">
+        <svg class="floral-svg-light w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-bl">
+        <svg class="floral-svg-light w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-br">
+        <svg class="floral-svg-light w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="relative z-10 mx-auto max-w-6xl px-6 text-center">
+
+        <p class="fade-item section-kicker text-[#efcf9c]">
+          Hitung Mundur
+        </p>
+
+        <h2 class="fade-item mt-2 font-serif text-3xl text-[#fff4e6] sm:text-4xl">
+          Menuju Hari Bahagia
+        </h2>
+
+        <!-- Gold Ornamental Divider -->
+        <div class="fade-item mx-auto my-6 flex items-center justify-center gap-3">
+          <span class="h-px w-12 bg-gradient-to-r from-transparent via-[#e7c58f]/70 to-transparent sm:w-20"></span>
+          <span class="text-xs text-[#e7c58f]">✦</span>
+          <span class="h-px w-12 bg-gradient-to-r from-transparent via-[#e7c58f]/70 to-transparent sm:w-20"></span>
+        </div>
+
+        <div id="countdownGrid"
+          class="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
+
+          <div class="countdown-card fade-item">
+            <div class="countdown-card-inner">
+              <strong id="days" class="countdown-num">00</strong>
+              <span class="countdown-label">Hari</span>
+            </div>
+          </div>
+
+          <div class="countdown-card fade-item">
+            <div class="countdown-card-inner">
+              <strong id="hours" class="countdown-num">00</strong>
+              <span class="countdown-label">Jam</span>
+            </div>
+          </div>
+
+          <div class="countdown-card fade-item">
+            <div class="countdown-card-inner">
+              <strong id="minutes" class="countdown-num">00</strong>
+              <span class="countdown-label">Menit</span>
+            </div>
+          </div>
+
+          <div class="countdown-card fade-item">
+            <div class="countdown-card-inner">
+              <strong id="seconds" class="countdown-num">00</strong>
+              <span class="countdown-label">Detik</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fade-item mx-auto mt-10 inline-flex items-center gap-3 rounded-full border border-[#e7c58f]/60 bg-[#5c1c28]/60 px-8 py-3.5 shadow-xl backdrop-blur-md transition hover:border-[#f5dfbf]">
+          <span class="text-[#e7c58f]">🗓</span>
+          <span class="font-serif text-sm tracking-wide text-[#f5dfbf]">
+            Jum'at, 28 Agustus 2026
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         EVENTS
+    ========================================================== -->
+    <section id="events" class="bg-[#f9e9df] py-20 sm:py-28">
+
+      <div class="mx-auto max-w-6xl px-6">
+
+        <div class="text-center">
+          <p class="fade-item section-kicker text-[#9b4b59]">
+            Rangkaian Acara
+          </p>
+          <p class="fade-item mx-auto mt-3 max-w-xl font-serif text-sm leading-7 text-[#795158]">
+            Dengan mengharap ridho Allah SWT, kami memohon keikhlasan langkah dan doa restu Bapak/Ibu/Saudara/i untuk menyaksikan akad suci dan perayaan bahagia kami.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-7 md:grid-cols-2">
+
+          <!-- AKAD -->
+          <article class="event-card fade-item">
+            <div class="event-line"></div>
+
+            <p class="font-serif text-[11px] uppercase tracking-[.28em] text-[#a3535f]">
+              Akad Nikah
+            </p>
+
+            <h3 class="mt-5 font-script text-5xl text-[#873e4d]">
+              Jum'at
+            </h3>
+
+            <p class="mt-1 font-serif text-5xl text-[#b86c73]">
+              28
+            </p>
+
+            <p class="mt-1 font-serif text-lg">
+              Agustus 2026
+            </p>
+
+            <div class="my-7 h-px bg-[#9c5960]/20"></div>
+
+            <p class="font-serif text-sm font-semibold text-[#593b40]">
+              08.00 WIB — Selesai
+            </p>
+
+            <h4 class="mt-7 font-serif text-xl font-semibold text-[#8c4550]">
+              Mesjid Baitul Makmur
+            </h4>
+
+            <p class="mt-2 text-xs leading-6 text-[#76565a]">
+              Pasar Kuok, Kec. Batang Kapas<br>
+              Kab. Pesisir Selatan
+            </p>
+
+            <a
+              href="https://www.google.com/maps?q=HJ42+M6V+Masjid+Baitul+Makmur,+Pasar+Kuok,+Batang+Kapas,+Iv+Koto+Hilie,+Kec.+Batang+Kapas,+Kabupaten+Pesisir+Selatan,+Sumatera+Barat+25661&ftid=0x2e2cb49dc27185a9:0xafafe28aa2dd6e58&entry=gps&shh=CAE&lucs=,94297699,94231188,94280568,47071704,94218641,94282134,100813464,94286869,100820247,100822499&g_ep=CAISEjI2LjMxLjUuOTU0MzA2MDQzMBgAINeCAypdLDk0Mjk3Njk5LDk0MjMxMTg4LDk0MjgwNTY4LDQ3MDcxNzA0LDk0MjE4NjQxLDk0MjgyMTM0LDEwMDgxMzQ2NCw5NDI4Njg2OSwxMDA4MjAyNDcsMTAwODIyNDk5QgJJRA%3D%3D&skid=0f8678d5-f42c-4c36-9cc6-c1144c2081fc&g_st=ic"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="event-button mt-7">
+              Google Maps
+            </a>
+          </article>
+
+          <!-- RESEPSI -->
+          <article class="event-card fade-item">
+            <div class="event-line"></div>
+
+            <p class="font-serif text-[11px] uppercase tracking-[.28em] text-[#a3535f]">
+              Resepsi
+            </p>
+
+            <h3 class="mt-5 font-script text-5xl text-[#873e4d]">
+              Jum'at
+            </h3>
+
+            <p class="mt-1 font-serif text-5xl text-[#b86c73]">
+              28
+            </p>
+
+            <p class="mt-1 font-serif text-lg">
+              Agustus 2026
+            </p>
+
+            <div class="my-7 h-px bg-[#9c5960]/20"></div>
+
+            <p class="font-serif text-sm font-semibold text-[#593b40]">
+              10.00 WIB — Selesai
+            </p>
+
+            <h4 class="mt-7 font-serif text-xl font-semibold text-[#8c4550]">
+              Lokasi Resepsi
+            </h4>
+
+            <p class="mt-2 text-xs leading-6 text-[#76565a]">
+              Pasar Kuok, Kec. Batang Kapas<br>
+              Kab. Pesisir Selatan
+            </p>
+
+            <a
+              href="https://www.google.com/maps/place/1%C2%B026'31.8%22S+100%C2%B036'01.7%22E/@-1.4421574,100.5979042,754m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d-1.4421574!4d100.6004791?hl=en&entry=ttu&g_ep=EgoyMDI2MDgwNS4xIKXMDSoASAFQAw%3D%3D"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="event-button mt-7">
+              Google Maps
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         DIGITAL GIFT + RSVP
+    ========================================================== -->
+    <section id="gift" class="relative overflow-hidden bg-[#fff6ef] py-20 sm:py-28">
+
+      <!-- Symmetrical 4-Corner Floral Frame (Rose Dark) -->
+      <div class="floral-corner-wrap floral-tl">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-tr">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-bl">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-br">
+        <svg class="floral-svg-dark w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="relative mx-auto max-w-6xl px-6">
+
+        <div class="grid gap-14 lg:grid-cols-[.9fr_1.1fr]">
+
+          <!-- GIFT -->
+          <div>
+            <p class="fade-item section-kicker text-[#a04e5b]">
+              Tanda Kasih
+            </p>
+
+            <h2 class="fade-item mt-3 font-serif text-3xl text-[#653c42]">
+              Hadiah Digital
+            </h2>
+
+            <p class="fade-item mt-4 max-w-md text-sm leading-7 text-[#805e62]">
+              Kehadiran serta doa tulus Anda adalah anugerah tak ternilai bagi kami. Namun apabila Bapak/Ibu/Saudara/i berkenan memberikan tanda kasih dari kejauhan, wadah digital ini kami sediakan tanpa mengurangi rasa hormat sedikit pun.
+            </p>
+
+            <div class="bank-card fade-item mt-9">
+
+              <div class="flex items-center justify-between">
+                <div class="font-body text-2xl font-bold tracking-tight">
+                  BRI
+                </div>
+
+                <span class="font-serif text-xs text-white/60">
+                  Digital Gift
+                </span>
+              </div>
+
+              <div class="mt-10">
+                <p class="font-body text-[10px] uppercase tracking-[.28em] text-white/55">
+                  Nomor Rekening
+                </p>
+
+                <p class="mt-2 font-serif text-2xl tracking-[.08em] sm:text-3xl">
+                  5480 0102 6568 538
+                </p>
+              </div>
+
+              <div class="mt-7 flex items-end justify-between gap-4">
+                <div>
+                  <p class="font-body text-[9px] uppercase tracking-[.2em] text-white/50">
+                    Atas Nama
+                  </p>
+                  <p class="mt-1 font-serif text-sm">
+                    Mona Melda
+                  </p>
+                </div>
+
+                <button id="copyAccount"
+                  class="border border-white/30 bg-white/10 px-4 py-2 text-[9px] font-semibold uppercase tracking-[.15em] backdrop-blur-md transition hover:bg-white/20">
+                  Salin Nomor
+                </button>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- RSVP -->
+          <div id="rsvp">
+
+            <p class="fade-item section-kicker text-[#a04e5b]">
+              RSVP & Ucapan
+            </p>
+
+            <h2 class="fade-item mt-3 font-serif text-3xl text-[#653c42]">
+              Konfirmasi Kehadiran
+            </h2>
+
+            <p class="fade-item mt-4 text-sm leading-7 text-[#805e62]">
+              Titipkan doa dan konfirmasi kehadiran Anda untuk melengkapi kebahagiaan hari suci kami.
+            </p>
+
+            <form id="wishForm" class="mt-9">
+
+              <div class="fade-item grid gap-8 sm:grid-cols-2">
+
+                <label class="luxury-field">
+                  <span>Nama Lengkap</span>
+                  <input id="wishName" type="text" required autocomplete="name">
+                </label>
+
+                <label class="luxury-field">
+                  <span>Kehadiran</span>
+                  <select id="attendance" required>
+                    <option value="">Pilih</option>
+                    <option value="Akan Hadir">Akan Hadir</option>
+                    <option value="Berhalangan">Berhalangan</option>
+                  </select>
+                </label>
+
+              </div>
+
+              <label class="luxury-field fade-item mt-8">
+                <span>Ucapan & Doa</span>
+                <textarea
+                  id="wishMessage"
+                  rows="4"
+                  required
+                  placeholder="Tuliskan doa terbaik untuk kami..."></textarea>
+              </label>
+
+              <button
+                type="submit"
+                class="fade-item mt-8 w-full border border-[#9d4d5a] bg-[#9d4d5a] px-6 py-4 text-[10px] font-semibold uppercase tracking-[.25em] text-white transition hover:bg-[#803b49]">
+                Kirim Ucapan
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         WISHES
+    ========================================================== -->
+    <section id="wishes" class="bg-[#f6e4da] py-20 sm:py-24">
+
+      <div class="mx-auto max-w-6xl px-6">
+
+        <div class="text-center">
+          <p class="fade-item section-kicker text-[#9d4d5a]">
+            Doa & Ucapan Terbaik
+          </p>
+
+          <p class="fade-item mt-3 font-serif text-sm italic text-[#76545a]">
+            “Terima kasih atas doa dan cinta yang diberikan”
+          </p>
+        </div>
+
+        <div id="wishList"
+          class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         CLOSING
+    ========================================================== -->
+    <footer class="relative overflow-hidden bg-[#632b38] px-6 py-20 text-center text-[#f8e5d0] sm:py-28">
+
+      <!-- Symmetrical 4-Corner Floral Frame (Gold Light) -->
+      <div class="floral-corner-wrap floral-tl">
+        <svg class="floral-svg-light w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-tr">
+        <svg class="floral-svg-light w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-bl">
+        <svg class="floral-svg-light w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="floral-corner-wrap floral-br">
+        <svg class="floral-svg-light w-24 sm:w-36 md:w-44 h-auto" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 190 C10 100 100 10 190 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M20 190 C20 110 110 20 190 20" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M15 15 C40 10 60 25 50 45 C42 60 20 50 25 30 C28 20 40 22 38 32" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <g transform="translate(35, 35)">
+            <path d="M30 5 C45 -5 65 10 60 30 C55 48 35 60 15 50 C-5 40 -5 15 15 10 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M35 12 C48 4 60 18 54 32 C48 46 30 52 18 42 C6 32 10 15 25 14 Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1"/>
+            <path d="M28 20 C35 15 42 22 38 30 C34 38 24 40 18 32 C14 26 18 18 25 20 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M55 15 C70 5 85 20 75 35 C65 42 50 30 55 15 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <path d="M15 55 C5 70 20 85 35 75 C42 65 30 50 15 55 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1"/>
+            <circle cx="78" cy="48" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="88" cy="58" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="48" cy="78" r="3" fill="currentColor" fill-opacity="0.8"/>
+            <circle cx="58" cy="88" r="2.5" fill="currentColor" fill-opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="relative mx-auto max-w-3xl">
+
+        <p class="fade-item font-serif text-[10px] uppercase tracking-[.35em] text-[#d9b47c]">
+          Ungkapan Terima Kasih
+        </p>
+
+        <p class="fade-item mx-auto mt-4 max-w-xl font-serif text-sm leading-7 text-[#ead8c7]/90">
+          Dari relung hati yang terdalam, keluarga besar kami menyampaikan terima kasih atas simpati, kasih sayang, dan doa restu yang diberikan. Semoga Allah SWT membalas setiap kebaikan dengan keberkahan yang berlimpah.
+        </p>
+
+        <h2 class="fade-item mt-8 font-script text-7xl text-[#efd3a7] sm:text-8xl">
+          Mona & Verly
+        </h2>
+
+        <p class="fade-item mt-3 font-serif text-lg tracking-[.25em] text-[#e8c793]">
+          28 . 08 . 2026
+        </p>
+
+        <div class="fade-item mx-auto my-8 h-px w-24 bg-[#d8b476]/60"></div>
+
+        <p class="fade-item font-arabic text-2xl">
+          جَزَاكُمُ اللَّهُ خَيْرًا
+        </p>
+
+        <p class="fade-item mt-3 font-serif text-sm italic text-[#f0d9c5]/70">
+          Terima kasih
+        </p>
+
+      </div>
+    </footer>
+
+  </main>
+
+
+  <!-- Toast -->
+  <div id="toast"
+    class="pointer-events-none fixed bottom-6 left-1/2 z-[9998] -translate-x-1/2 translate-y-10 border border-white/20 bg-[#632b38]/95 px-5 py-3 text-xs text-white opacity-0 shadow-2xl backdrop-blur-xl transition-all duration-300">
+    <span id="toastMessage">Berhasil</span>
+  </div>
+
+
+  <!-- =========================================================
+       AUDIO
+       JS menangani kondisi audio tanpa source / autoplay block.
+  ========================================================== -->
+  <audio id="bgMusic" loop preload="none" aria-hidden="true"></audio>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

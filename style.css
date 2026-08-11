@@ -1,0 +1,1005 @@
+/* style.css */
+
+/* =========================================================
+   DESIGN TOKENS
+========================================================= */
+:root {
+  --rose-deep: #632b38;
+  --rose: #8e4553;
+  --rose-mid: #9d5260;
+  --rose-soft: #c98288;
+  --blush: #e7c4bd;
+  --cream: #fff6ef;
+  --cream-deep: #f8e9df;
+  --gold: #d9b476;
+  --gold-light: #efd3a7;
+  --ink: #4e3439;
+
+  --shadow-luxury: 0 25px 80px rgba(91, 37, 48, .13);
+}
+
+/* =========================================================
+   BASE
+========================================================= */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--cream);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #9d5260;
+  color: #fff;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+.font-body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.font-serif {
+  font-family: "Playfair Display", serif;
+}
+
+.font-script {
+  font-family: "Great Vibes", cursive;
+}
+
+.font-arabic {
+  font-family: "Amiri", serif;
+}
+
+
+/* =========================================================
+   OPENING GATE
+========================================================= */
+#openingGate {
+  transition:
+    opacity .9s cubic-bezier(.22, 1, .36, 1),
+    visibility .9s;
+}
+
+#openingGate.is-opening {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.gate-panel {
+  animation: gateReveal 1.3s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+@keyframes gateReveal {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+.hero {
+  isolation: isolate;
+}
+
+.hero-background {
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.025);
+  animation: heroZoom 18s ease-out forwards;
+  will-change: transform;
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1.08);
+  }
+
+  to {
+    transform: scale(1.025);
+  }
+}
+
+.scroll-cue {
+  border-radius: 50%;
+  animation: floatCue 2.4s ease-in-out infinite;
+}
+
+@keyframes floatCue {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(7px);
+  }
+}
+
+
+/* =========================================================
+   EDITORIAL DETAILS
+========================================================= */
+.section-kicker {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .34em;
+  text-transform: uppercase;
+}
+
+.editorial-panel::before,
+.editorial-panel::after {
+  content: "";
+  position: absolute;
+  width: 72px;
+  height: 72px;
+  border-color: rgba(157, 82, 96, .28);
+  pointer-events: none;
+}
+
+.editorial-panel::before {
+  top: 13px;
+  left: 13px;
+  border-top: 1px solid;
+  border-left: 1px solid;
+}
+
+.editorial-panel::after {
+  right: 13px;
+  bottom: 13px;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
+}
+
+
+/* =========================================================
+   LUXURY SYMBOL CARDS
+========================================================= */
+.symbol-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  overflow: hidden;
+  border-radius: 24px;
+  padding: 14px;
+
+  background: linear-gradient(145deg, rgba(125, 48, 62, 0.6), rgba(75, 24, 34, 0.8));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(231, 197, 143, 0.45);
+
+  box-shadow:
+    0 20px 50px rgba(50, 15, 23, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+
+  transition:
+    transform .5s cubic-bezier(.16, 1, .3, 1),
+    box-shadow .5s ease,
+    border-color .5s ease;
+}
+
+.symbol-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(245, 223, 191, 0.8);
+  box-shadow:
+    0 28px 60px rgba(50, 15, 23, 0.48),
+    0 0 25px rgba(231, 197, 143, 0.25);
+}
+
+.symbol-image-wrap {
+  position: relative;
+  min-height: 260px;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid rgba(231, 197, 143, 0.35);
+}
+
+.symbol-image-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    transparent 60%,
+    rgba(75, 24, 34, 0.35) 100%
+  );
+  pointer-events: none;
+}
+
+.symbol-image-wrap img {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform .8s cubic-bezier(.16, 1, .3, 1);
+  filter: saturate(1.05);
+}
+
+.symbol-card:hover .symbol-image-wrap img {
+  transform: scale(1.06);
+}
+
+.symbol-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px 28px;
+}
+
+.symbol-content h3 {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.symbol-content h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 42px;
+  height: 1.5px;
+  background: linear-gradient(to right, #e7c58f, transparent);
+}
+
+
+/* =========================================================
+   STORY / KISAH KAMI TIMELINE
+========================================================= */
+.story-timeline {
+  position: relative;
+}
+
+.story-timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    #e7c58f,
+    #9d5260 50%,
+    #e7c58f
+  );
+  border-radius: 2px;
+}
+
+@media (min-width: 640px) {
+  .story-timeline::before {
+    left: 9px;
+  }
+}
+
+.story-node {
+  position: absolute;
+  left: -23px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #9d5260;
+  border: 3px solid #fffaf5;
+  box-shadow: 0 0 12px rgba(157, 82, 96, 0.45);
+  z-index: 2;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+@media (min-width: 640px) {
+  .story-node {
+    left: -30px;
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.story-item:hover .story-node {
+  transform: scale(1.3);
+  background: #d9b476;
+}
+
+.story-card {
+  position: relative;
+  padding: 22px 24px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(157, 82, 96, 0.18);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(99, 43, 56, 0.05);
+  transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.story-card:hover {
+  transform: translateX(6px);
+  border-color: rgba(157, 82, 96, 0.4);
+  box-shadow: 0 15px 40px rgba(99, 43, 56, 0.1);
+}
+
+.story-stat-card {
+  padding: 16px 8px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(157, 82, 96, 0.2);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(99, 43, 56, 0.04);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.story-stat-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(157, 82, 96, 0.4);
+}
+
+
+/* =========================================================
+   COUPLE PORTRAIT
+========================================================= */
+.couple-frame {
+  position: relative;
+  width: min(310px, 75vw);
+  aspect-ratio: 4 / 5.2;
+  overflow: hidden;
+
+  border-radius: 180px 180px 8px 8px;
+
+  border: 1px solid rgba(157, 82, 96, .28);
+  background: #ead2c9;
+  box-shadow: var(--shadow-luxury);
+}
+
+.couple-frame::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  z-index: 2;
+  border: 1px solid rgba(239, 211, 167, .7);
+  border-radius: 170px 170px 4px 4px;
+  pointer-events: none;
+}
+
+.couple-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: saturate(.88) sepia(.05);
+}
+
+
+/* =========================================================
+   COUNTDOWN
+========================================================= */
+.countdown-box {
+  min-width: 0;
+  padding: 20px 8px;
+  border: 1px solid rgba(239, 211, 167, .42);
+  background: rgba(255, 255, 255, .06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  animation: countdownIn .7s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.countdown-box strong {
+  display: block;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  font-weight: 400;
+  color: #f5dfbf;
+  line-height: 1;
+}
+
+.countdown-box span {
+  display: block;
+  margin-top: 8px;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: rgba(255, 244, 231, .58);
+}
+
+@keyframes countdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================================================
+   EVENT CARDS
+========================================================= */
+.event-card {
+  position: relative;
+  padding: 48px 30px;
+  text-align: center;
+  background:
+    linear-gradient(rgba(255,255,255,.76), rgba(255,255,255,.76)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Floral%20Postcard%20transparent%20background.png");
+  background-size: cover;
+  background-position: center;
+
+  border: 1px solid rgba(157, 82, 96, .2);
+  box-shadow: var(--shadow-luxury);
+}
+
+.event-card::before,
+.event-card::after {
+  content: "";
+  position: absolute;
+  inset: 11px;
+  pointer-events: none;
+}
+
+.event-card::before {
+  border-top: 1px solid rgba(157, 82, 96, .25);
+  border-bottom: 1px solid rgba(157, 82, 96, .25);
+}
+
+.event-card::after {
+  inset: 19px;
+  border-left: 1px solid rgba(217, 180, 118, .4);
+  border-right: 1px solid rgba(217, 180, 118, .4);
+}
+
+.event-line {
+  width: 90px;
+  height: 1px;
+  margin: 0 auto 26px;
+  background: rgba(157, 82, 96, .35);
+}
+
+.event-button {
+  position: relative;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(157, 82, 96, .35);
+  background: rgba(255, 250, 245, .85);
+
+  padding: 9px 24px;
+
+  color: #9a4b58;
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+
+  transition:
+    background .3s ease,
+    color .3s ease,
+    transform .3s ease;
+}
+
+.event-button:hover {
+  transform: translateY(-2px);
+  background: #9a4b58;
+  color: white;
+}
+
+
+/* =========================================================
+   BANK CARD
+========================================================= */
+.bank-card {
+  position: relative;
+  overflow: hidden;
+
+  max-width: 560px;
+  min-height: 275px;
+
+  padding: 30px;
+
+  background:
+    radial-gradient(circle at 90% 10%, rgba(255,255,255,.18), transparent 28%),
+    linear-gradient(135deg, #793745, #aa5662 60%, #7a3544);
+
+  border: 1px solid rgba(255,255,255,.22);
+
+  box-shadow:
+    0 22px 55px rgba(99, 43, 56, .24);
+
+  color: #fff8ef;
+}
+
+.bank-card::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  right: -80px;
+  bottom: -100px;
+
+  border: 1px solid rgba(239,211,167,.25);
+  border-radius: 50%;
+}
+
+
+/* =========================================================
+   COUNTDOWN LUXURY CARDS
+========================================================= */
+.countdown-card {
+  position: relative;
+  padding: 2px;
+  background: linear-gradient(135deg, rgba(231, 197, 143, 0.65), rgba(157, 82, 96, 0.25) 50%, rgba(231, 197, 143, 0.55));
+  border-radius: 14px;
+  box-shadow: 
+    0 18px 40px rgba(45, 12, 19, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+.countdown-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 
+    0 24px 50px rgba(45, 12, 19, 0.5),
+    0 0 25px rgba(231, 197, 143, 0.35);
+}
+
+.countdown-card-inner {
+  position: relative;
+  overflow: hidden;
+  padding: 28px 16px;
+  background: linear-gradient(145deg, rgba(110, 38, 50, 0.92), rgba(68, 20, 29, 0.96));
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Luxury corner accents */
+.countdown-card-inner::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 14px;
+  height: 14px;
+  border-top: 1px solid rgba(231, 197, 143, 0.75);
+  border-left: 1px solid rgba(231, 197, 143, 0.75);
+}
+
+.countdown-card-inner::after {
+  content: "";
+  position: absolute;
+  bottom: 7px;
+  right: 7px;
+  width: 14px;
+  height: 14px;
+  border-bottom: 1px solid rgba(231, 197, 143, 0.75);
+  border-right: 1px solid rgba(231, 197, 143, 0.75);
+}
+
+.countdown-num {
+  font-family: "Playfair Display", serif;
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #fae9d0;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+@media (min-width: 640px) {
+  .countdown-num {
+    font-size: 3.5rem;
+  }
+}
+
+.countdown-label {
+  margin-top: 10px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #e7c58f;
+}
+
+
+/* =========================================================
+   LUXURY FORM
+========================================================= */
+.luxury-field {
+  display: block;
+  position: relative;
+  border-bottom: 1px solid rgba(74, 44, 47, .28);
+  padding-bottom: 8px;
+}
+
+.luxury-field > span {
+  display: block;
+  margin-bottom: 8px;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: #9b5b62;
+}
+
+.luxury-field input,
+.luxury-field textarea,
+.luxury-field select {
+  width: 100%;
+  resize: none;
+
+  border: 0;
+  outline: 0;
+  background: transparent;
+
+  color: #553b40;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+}
+
+.luxury-field select {
+  appearance: none;
+}
+
+.luxury-field input:focus,
+.luxury-field textarea:focus,
+.luxury-field select:focus {
+  outline: none;
+}
+
+.luxury-field:focus-within {
+  border-color: #9d5260;
+}
+
+
+/* =========================================================
+   WISH CARDS
+========================================================= */
+.wish-card {
+  position: relative;
+  padding: 24px;
+
+  background: rgba(255, 250, 245, .72);
+  border: 1px solid rgba(157, 82, 96, .18);
+
+  box-shadow: 0 15px 45px rgba(91, 37, 48, .08);
+
+  transition: transform .4s ease;
+}
+
+.wish-card:hover {
+  transform: translateY(-4px);
+}
+
+
+/* =========================================================
+   LUXURY SYMMETRICAL FLORAL CORNER ORNAMENTS
+========================================================= */
+.floral-corner-wrap {
+  position: absolute;
+  pointer-events: none;
+  z-index: 10;
+  user-select: none;
+}
+
+.floral-tl {
+  top: 0;
+  left: 0;
+}
+
+.floral-tr {
+  top: 0;
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.floral-bl {
+  bottom: 0;
+  left: 0;
+  transform: scaleY(-1);
+}
+
+.floral-br {
+  bottom: 0;
+  right: 0;
+  transform: scale(-1);
+}
+
+.floral-svg-light {
+  color: #e7c58f;
+  opacity: 0.45;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.2));
+  transition: opacity 0.3s ease;
+}
+
+.floral-svg-dark {
+  color: #9d5260;
+  opacity: 0.35;
+  filter: drop-shadow(0 2px 6px rgba(157, 82, 96, 0.15));
+  transition: opacity 0.3s ease;
+}
+
+
+.wish-card::before {
+  content: "“";
+  position: absolute;
+  right: 18px;
+  top: 2px;
+
+  font-family: "Playfair Display", serif;
+  font-size: 60px;
+  line-height: 1;
+  color: rgba(157, 82, 96, .12);
+}
+
+.wish-card .wish-name {
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #713b45;
+}
+
+.wish-card .wish-status {
+  margin-top: 3px;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #a35c65;
+}
+
+.wish-card .wish-message {
+  margin-top: 15px;
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #72535a;
+}
+
+/* Wish Owner Action Controls */
+.wish-actions {
+  position: relative;
+  z-index: 5;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(157, 82, 96, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.btn-wish-edit,
+.btn-wish-delete {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 12px;
+  border-radius: 4px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-wish-edit {
+  border: 1px solid rgba(157, 82, 96, 0.4);
+  background: rgba(255, 250, 245, 0.9);
+  color: #803b49;
+}
+
+.btn-wish-edit:hover {
+  background: #803b49;
+  color: #ffffff;
+  border-color: #803b49;
+}
+
+.btn-wish-delete {
+  border: 1px solid rgba(185, 28, 28, 0.35);
+  background: rgba(254, 242, 242, 0.9);
+  color: #991b1b;
+}
+
+.btn-wish-delete:hover {
+  background: #991b1b;
+  color: #ffffff;
+  border-color: #991b1b;
+}
+
+
+
+/* =========================================================
+   FADE / STAGGER
+========================================================= */
+.fade-item {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity .8s cubic-bezier(.16, 1, .3, 1),
+    transform .8s cubic-bezier(.16, 1, .3, 1);
+}
+
+.fade-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   TOAST
+========================================================= */
+#toast.is-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+
+/* =========================================================
+   MUSIC BUTTON
+========================================================= */
+#musicToggle {
+  border-radius: 50%;
+}
+
+#musicToggle.is-playing {
+  animation: musicPulse 1.7s ease-in-out infinite;
+}
+
+@keyframes musicPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(217,180,118,.25);
+  }
+
+  50% {
+    box-shadow: 0 0 0 10px rgba(217,180,118,0);
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media (max-width: 767px) {
+
+  .hero-background {
+    background-position: 56% center;
+  }
+
+  .symbol-card {
+    grid-template-columns: 1fr;
+  }
+
+  .symbol-image-wrap,
+  .symbol-image-wrap img {
+    min-height: 230px;
+    height: 230px;
+  }
+
+  .symbol-content {
+    padding: 28px;
+  }
+
+  .event-card {
+    padding: 40px 20px;
+  }
+
+  .bank-card {
+    min-height: 250px;
+    padding: 25px;
+  }
+
+  .editorial-panel {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+
+  .couple-frame {
+    width: min(280px, 72vw);
+  }
+}
+
+@media (max-width: 420px) {
+
+  .countdown-box {
+    padding: 16px 4px;
+  }
+
+  .countdown-box strong {
+    font-size: 1.55rem;
+  }
+
+  .countdown-box span {
+    font-size: 7px;
+    letter-spacing: .1em;
+  }
+
+  .bank-card {
+    padding: 22px;
+  }
+
+  .bank-card .font-serif.text-2xl {
+    font-size: 1.15rem;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  .fade-item {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+
+/* =========================================================
+   SAFE AREA FOR MODERN PHONES
+========================================================= */
+@supports (padding: max(0px)) {
+
+  .hero > div:last-child {
+    padding-bottom: max(4rem, env(safe-area-inset-bottom));
+  }
+
+  footer {
+    padding-bottom: max(5rem, env(safe-area-inset-bottom));
+  }
+}
